@@ -239,4 +239,4 @@ def task_detail(request, task_id: int):
         return HttpResponse(status=204)
 
     # If the method is not recognised
-    return HttpResponseNotAllowed(['GET', 'PUT', 'PATCH', 'DELETE'])
+    return HttpResponseNotAllowed(['GET', 'PUT', 'PATCH', 'DELETE', 'POST'])
